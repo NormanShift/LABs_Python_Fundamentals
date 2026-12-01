@@ -2,6 +2,7 @@ from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
+from sklearn.linear_model import LogisticRegression
 
 DATA = Path(__file__).parent
 apartments = pd.read_csv(DATA / "data/apartments.csv")
@@ -99,3 +100,33 @@ print(churn["churned"].value_counts(normalize=True) * 100)
 #----
 # e7:
 
+Xc = churn.drop(columns=["customer_id", "churned"]) # Features
+yc = churn["churned"] # Label (y is the correct answer, the thing we are trying to predict)
+
+Xc_train, Xc_test, yc_train, yc_test = train_test_split(
+    Xc,
+    yc,
+    test_size=0.2,
+    random_state=42,
+    stratify=yc
+)
+
+log = LogisticRegression(max_iter=1000)
+log.fit(Xc_train, yc_train)
+
+accuracy = log.score(Xc_test, yc_test)
+
+print(round(accuracy, 3))
+
+#----
+# e8:
+
+probabilities = log.predict_proba(Xc_test[:5])
+predictions = log.predict(Xc_test[:5])
+
+print(probabilities.round(2))
+print(predictions)
+
+""" Each row from predict_proba contains: [probability of staying, probability of churning]. The prediction is 1 when the probability of churning is greater than 0.5. Otherwise, the prediction is 0. """
+
+#----

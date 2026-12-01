@@ -42,3 +42,60 @@ reg.fit(X_train, y_train)
 score = reg.score(X_test, y_test)
 
 print(round(score, 3))
+
+#----
+# e4:
+
+coefficients = pd.Series(reg.coef_, index=X.columns)
+
+print(coefficients.round())
+
+""" A balcony adds approximately 146000 kr to the predicted price.
+Each additional kilometre from the centre reduces the predicted price by approximately 109000 kr, all else being equal. """
+
+#----
+# e5:
+
+# Exercise 5
+# The outer square brackets are important. The dictionary {...} describes one apartment, while the list [...] tells pandas that it represents one row in the DataFrame. If you forget the outer square brackets, pandas will think you are trying to create a DataFrame with multiple rows, and it will throw an error.
+new_apartment = pd.DataFrame([{
+    "area_m2": 65,
+    "rooms": 3,
+    "floor": 2,
+    "year_built": 1995,
+    "distance_center_km": 1.8,
+    "balcony": 1,
+    "monthly_fee_kr": 3500,
+    "district_Centrum": 0,
+    "district_Eriksberg": 0,
+    "district_Gottsunda": 0,
+    "district_Luthagen": 1,
+    "district_Sävja": 0
+}])
+
+new_apartment.head()
+
+# new_apartment = new_apartment[X.columns]
+
+prediction = reg.predict(new_apartment)
+
+print(round(prediction[0]), "kr")
+
+# print(round(prediction[0], -3), "kr". Can be used if rounding to the nearest thousand is desired.
+
+#----
+# e6:
+
+print(churn["churned"].value_counts())
+
+# 834 customers stayed.
+# 166 customers churned.
+
+print(churn["churned"].value_counts(normalize=True) * 100)
+# Same as above, but in percentage form:
+# 83.4% stayed
+# 16.6% churned
+
+#----
+# e7:
+

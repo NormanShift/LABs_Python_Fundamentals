@@ -3,6 +3,7 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 from sklearn.linear_model import LogisticRegression
+from sklearn.tree import DecisionTreeClassifier, export_text
 
 DATA = Path(__file__).parent
 apartments = pd.read_csv(DATA / "data/apartments.csv")
@@ -130,3 +131,27 @@ print(predictions)
 """ Each row from predict_proba contains: [probability of staying, probability of churning]. The prediction is 1 when the probability of churning is greater than 0.5. Otherwise, the prediction is 0. """
 
 #----
+# e9:
+
+tree = DecisionTreeClassifier(
+    max_depth=3,
+    random_state=42
+)
+
+tree.fit(Xc_train, yc_train)
+
+tree_accuracy = tree.score(Xc_test, yc_test)
+
+print("Decision tree accuracy:", round(tree_accuracy, 3))
+print("Logistic regression accuracy:", round(accuracy, 3))
+
+""" The logistic regression has an accuracy of about 0.860. The decision tree has an accuracy of about 0.855. Their performance is almost the same, although logistic regression is slightly more accurate on this test set. """
+
+#----
+# e10:
+
+tree_text = export_text(tree, feature_names=list(Xc.columns))
+
+print(tree_text)
+
+""" The tree first asks whether days_since_last_order is less than or equal to 185.5. This makes sense because a customer who has not ordered for a long time may be more likely to have left the webshop. """

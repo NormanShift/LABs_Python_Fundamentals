@@ -135,3 +135,20 @@ for size in network_sizes:
 
 #----
 # e6:
+
+plt.plot(mlp.loss_curve_)
+plt.xlabel("Epoch")
+plt.ylabel("Loss")
+plt.title("Neural network loss during training")
+plt.show()
+
+print("Number of epochs:", mlp.n_iter_)
+
+
+""" The loss decreases quickly during the first epochs.
+It then decreases more slowly and eventually flattens out. This means that the network learns rapidly at first, but later epochs produce progressively smaller improvements.
+mlp.n_iter_ shows how many epochs the network completed. """
+
+#----
+# e7:
+

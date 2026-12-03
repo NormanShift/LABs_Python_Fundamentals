@@ -9,6 +9,7 @@ from sklearn.datasets import load_digits
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LogisticRegression
 from sklearn.neural_network import MLPClassifier
+from sklearn.metrics import confusion_matrix
 
 DATA = Path(__file__).parent
 
@@ -84,5 +85,30 @@ print("Neural-network accuracy:", round(mlp_accuracy, 3))
 print("Logistic regression (baseline):", round(baseline_accuracy, 3))
 print("Neural network:", round(mlp_accuracy, 3))
 
+""" On this test set, the neural network correctly classifies a greater proportion of the handwritten-digit images than the logistic-regression baseline. """
+
 #----
 # e4:
+
+y_pred = mlp.predict(X_test_scaled)
+
+# Create a confusion matrix to visualize the performance of the model. The confusion matrix shows how many examples of each digit were correctly classified and how many were misclassified as other digits.
+matrix = confusion_matrix(y_test, y_pred)
+
+print(matrix)
+
+# Print only the missclassified examples: Comparing the predicted labels to the true labels and printing only the examples where they differ.
+for real_digit in range(10):
+    for predicted_digit in range(10):
+        count = matrix[real_digit, predicted_digit]
+
+        if real_digit != predicted_digit and count > 0:
+            print(
+                f"Real {real_digit}, predicted {predicted_digit}: {count}"
+            )
+
+# Most values are on the diagonal, so most images were classified correctly. Values outside the diagonal show the mistakes.
+
+#----
+# e5:
+

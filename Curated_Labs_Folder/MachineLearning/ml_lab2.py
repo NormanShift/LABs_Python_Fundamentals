@@ -4,6 +4,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 from sklearn.linear_model import LogisticRegression
 from sklearn.tree import DecisionTreeClassifier, export_text
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import StandardScaler
 
 DATA = Path(__file__).parent
 apartments = pd.read_csv(DATA / "data/apartments.csv")
@@ -155,3 +157,33 @@ tree_text = export_text(tree, feature_names=list(Xc.columns))
 print(tree_text)
 
 """ The tree first asks whether days_since_last_order is less than or equal to 185.5. This makes sense because a customer who has not ordered for a long time may be more likely to have left the webshop. """
+
+#----
+# e11 - Unsupervised learning:
+
+Xk = churn[["orders_last_year", "avg_order_value"]]
+
+scaler = StandardScaler()
+Xk_scaled = scaler.fit_transform(Xk)
+
+kmeans = KMeans(
+    n_clusters=3,
+    n_init=10,
+    random_state=42
+)
+
+churn["group"] = kmeans.fit_predict(Xk_scaled)
+
+group_summary = churn.groupby("group").agg(
+    customers=("customer_id", "count"),
+    avg_orders=("orders_last_year", "mean"),
+    avg_order_value=("avg_order_value", "mean"),
+    churn_rate=("churned", "mean")
+)
+
+print(group_summary.round(2))
+
+""" Group 0 is the few-orders group because it has the lowest average number of orders. It also has the highest churn rate.
+Group 1 is the many-orders group because it has the highest average number of orders.
+Group 2 is the big-orders group because it has the highest average order value, at approximately 960 kr per order.
+The group numbers themselves have no ranking or inherent meaning. They are only labels assigned by K-means. """

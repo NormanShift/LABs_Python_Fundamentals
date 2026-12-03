@@ -112,3 +112,26 @@ for real_digit in range(10):
 #----
 # e5:
 
+network_sizes = [
+    (5,),
+    (20,),
+    (100,),
+    (100, 50)
+]
+
+for size in network_sizes:
+    test_mlp = MLPClassifier(
+        hidden_layer_sizes=size,
+        max_iter=1000,
+        random_state=42
+    )
+
+    test_mlp.fit(X_train_scaled, y_train)
+    test_accuracy = test_mlp.score(X_test_scaled, y_test)
+
+    print(size, round(test_accuracy, 3))
+
+""" The network with only 5 hidden neurons performs worse. But, increasing the size from 20 to 100 neurons, or adding another hidden layer, does not improve the test accuracy here. Therefore, a bigger neural network is not always better. """
+
+#----
+# e6:

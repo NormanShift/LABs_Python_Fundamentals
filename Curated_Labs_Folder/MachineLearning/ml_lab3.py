@@ -235,3 +235,15 @@ print(
 
 """ Both models have approximately the same overall accuracy. However, scaling increases recall for churned customers from about 0.12 to about 0.24.
 The scaled model is therefore better at finding customers who actually churn, even though accuracy alone does not show that. This demonstrates why accuracy should not be the only metric used with an imbalanced target. """
+
+#----
+# e9 - Written answer:
+""" I recommend using logistic regression rather than the neural network.
+
+Reason 1:
+The churn dataset contains only 1,000 customers and a small number of tabular features. A neural network is unnecessarily complex for such a small dataset.
+
+Reason 2:
+Logistic regression is easier to interpret. Its coefficients can help explain which customer characteristics are associated with churn, while the neural network is more difficult to explain.
+Before choosing the final model, I would also compare recall for churned customers, because accuracy alone can hide poor performance on the smaller churned class. """
+

@@ -152,3 +152,25 @@ mlp.n_iter_ shows how many epochs the network completed. """
 #----
 # e7:
 
+wrong_indices = (y_pred != y_test).nonzero()[0]
+first_wrong = wrong_indices[0]
+
+plt.imshow(
+    X_test[first_wrong].reshape(8, 8),
+    cmap="Greys"
+)
+plt.title(
+    f"Real: {y_test[first_wrong]}, "
+    f"Prediction: {y_pred[first_wrong]}"
+)
+plt.show()
+
+print("Real digit:", y_test[first_wrong])
+print("Network's guess:", y_pred[first_wrong])
+
+""" The real digit is 6, but the network predicted 8.
+The handwritten shape contains closed or nearly closed areas, which may make it resemble an 8 in this low-resolution image.
+Yes, I myself would correctly have guessed 6 and not 8. Actually not even a guess. That is clearly not an eight as the left side arc also reveals in combination with the vertically flipped hook atop. """
+#----
+# e8:
+

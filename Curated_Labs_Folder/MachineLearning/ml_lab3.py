@@ -239,6 +239,7 @@ The scaled model is therefore better at finding customers who actually churn, ev
 #----
 # e9 - Written answer:
 """ I recommend using logistic regression rather than the neural network.
+The model should be only as complicated as the problem requires. A more complex model is not automatically a better one.
 
 Reason 1:
 The churn dataset contains only 1,000 customers and a small number of tabular features. A neural network is unnecessarily complex for such a small dataset.

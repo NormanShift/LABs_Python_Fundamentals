@@ -10,6 +10,9 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LogisticRegression
 from sklearn.neural_network import MLPClassifier
 from sklearn.metrics import confusion_matrix
+from sklearn.metrics import accuracy_score, recall_score
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 DATA = Path(__file__).parent
 
@@ -174,3 +177,61 @@ Yes, I myself would correctly have guessed 6 and not 8. Actually not even a gues
 #----
 # e8:
 
+# Exercise 8
+
+X_churn = churn.drop(columns=["customer_id", "churned"])
+y_churn = churn["churned"]
+
+Xc_train, Xc_test, yc_train, yc_test = train_test_split(
+    X_churn,
+    y_churn,
+    test_size=0.2,
+    random_state=42,
+    stratify=y_churn
+)
+
+# Without scaling
+mlp_unscaled = MLPClassifier(
+    hidden_layer_sizes=(20,),
+    max_iter=1000,
+    random_state=42
+)
+
+mlp_unscaled.fit(Xc_train, yc_train)
+pred_unscaled = mlp_unscaled.predict(Xc_test)
+
+# With scaling
+mlp_scaled = make_pipeline(
+    StandardScaler(),
+    MLPClassifier(
+        hidden_layer_sizes=(20,),
+        max_iter=1000,
+        random_state=42
+    )
+)
+
+mlp_scaled.fit(Xc_train, yc_train)
+pred_scaled = mlp_scaled.predict(Xc_test)
+
+# Compare the results
+accuracy_unscaled = accuracy_score(yc_test, pred_unscaled)
+recall_unscaled = recall_score(yc_test, pred_unscaled)
+
+accuracy_scaled = accuracy_score(yc_test, pred_scaled)
+recall_scaled = recall_score(yc_test, pred_scaled)
+
+print(
+    "Without scaling:",
+    "accuracy =", round(accuracy_unscaled, 2),
+    "recall =", round(recall_unscaled, 2)
+)
+
+print(
+    "With scaling:",
+    "accuracy =", round(accuracy_scaled, 2),
+    "recall =", round(recall_scaled, 2)
+)
+
+
+""" Both models have approximately the same overall accuracy. However, scaling increases recall for churned customers from about 0.12 to about 0.24.
+The scaled model is therefore better at finding customers who actually churn, even though accuracy alone does not show that. This demonstrates why accuracy should not be the only metric used with an imbalanced target. """

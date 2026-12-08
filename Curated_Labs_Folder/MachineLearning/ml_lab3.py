@@ -13,12 +13,18 @@ from sklearn.metrics import confusion_matrix
 from sklearn.metrics import accuracy_score, recall_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
+from sklearn.compose import TransformedTargetRegressor
+from sklearn.linear_model import LinearRegression
+from sklearn.neural_network import MLPRegressor
 
 DATA = Path(__file__).parent
 
 digits = load_digits() # built into scikit-learn, no file needed
 
 churn = pd.read_csv(DATA / "data/churn.csv")
+
+# Adding apartmens dataset for exercise 10 (challenge)
+apartments = pd.read_csv(DATA / "data/apartments.csv")
 
 #----
 # e1:
@@ -248,3 +254,68 @@ Reason 2:
 Logistic regression is easier to interpret. Its coefficients can help explain which customer characteristics are associated with churn, while the neural network is more difficult to explain.
 Before choosing the final model, I would also compare recall for churned customers, because accuracy alone can hide poor performance on the smaller churned class. """
 
+#----
+# e10 (challenge):
+
+# apartments.shape
+
+Xa = apartments.drop(columns="price_kr") # Can be thought of as Xa gets the inverted data, while ya (declared below) gets the target variable (price_kr) that we want to predict. The model will learn to predict ya based on Xa.
+
+ya = apartments["price_kr"]
+# The "a" in "Xa" and "ya" helps distinguish the apartment variables from the digits and churn variables already in the file.
+
+Xa = pd.get_dummies(Xa, dtype=int) # get_dummies() converts 'district' into numeric indicator columns. 6 in total (one for every district).
+
+# print(Xa.shape)
+
+# Split the data into training and test sets
+Xa_train, Xa_test, ya_train, ya_test = train_test_split(
+    Xa,
+    ya,
+    test_size=0.2,
+    random_state=42
+) # There is no stratify here because apartment price is continuous rather than a class label.
+
+# Train the linear-regression baseline.
+linear_model = LinearRegression()
+linear_model.fit(Xa_train, ya_train)
+
+linear_r2 = linear_model.score(Xa_test, ya_test) # For LinearRegression, .score() returns R².
+
+# Build the first MLP pipeline
+# (architecture: 12 inputs → 50 neurons → 50 neurons → 1 numeric output)
+mlp_pipeline = make_pipeline(
+    StandardScaler(),
+    MLPRegressor(
+        hidden_layer_sizes=(50, 50),
+        max_iter=1000,
+        random_state=42
+    )
+) # MLPRegressor is used because apartment price is a number. A distinction can be made, MLPClassifier for classes from MLPRegressor for numbers.
+
+mlp_pipeline.fit(Xa_train, ya_train) # Tranining the MLPRegressor model on the training data.
+
+mlp_r2 = mlp_pipeline.score(Xa_test, ya_test) # Generating R² for the MLPRegressor model on the test data.
+
+# Because the target prices are measured in millions of kronor, this direct version may learn poorly or raise a convergence warning. That is why the exercise includes the hint to scale y. The next step is to build a second MLP pipeline that scales the target variable.
+
+mlp_model = TransformedTargetRegressor(
+    regressor=make_pipeline(
+        StandardScaler(),
+        MLPRegressor(
+            hidden_layer_sizes=(50, 50),
+            max_iter=5000,
+            random_state=42
+        )
+    ),
+    transformer=StandardScaler()
+)
+
+mlp_model.fit(Xa_train, ya_train)
+
+mlp_r2 = mlp_model.score(Xa_test, ya_test)
+
+print("Linear regression R²:", round(linear_r2, 3))
+
+
+""" Linear regression has the higher test R². The neural network is more complex but does not perform better on this small tabular dataset. Therefore, linear regression is the better choice here. """

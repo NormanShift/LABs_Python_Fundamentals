@@ -80,4 +80,21 @@ print(answer_news)
 # Answer: The model has no internet access. It reports that it's training was cut of in the year 2023. The model answers best to it's abilities.
 
 #----
+# task 8
 
+ask_berry = "How many times does the letter r appear in the word strawberry?"
+
+answer_berry = ask(ask_berry)
+
+print(answer_berry)
+
+answer_berry_py = 'strawberry'.count('r')
+
+print(answer_berry_py)
+
+# Answer: The model is randomly wrong since it sees only tokens, while Python count() is right every time.
+
+#----
+# task 9: Written answer
+
+""" First, the LLM chatbot converts your prompt (text) into tokens. Tokens can be whole words, parts of words or punctuation. It then constructs the answer by predicting the next token, using patterns learned during training on huge datasets. This process repeats until the answer is complete. Randomness can be controlled by adjusting the temperature. """

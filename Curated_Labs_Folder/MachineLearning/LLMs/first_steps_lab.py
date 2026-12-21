@@ -48,4 +48,36 @@ print(answer)
 # Short answer: Same answer with 0 and different answers with 1.5.
 
 #----
+# task 6
+ask_alex = "My name is Alex."
+
+ask_name = "What is my name?"
+
+result_name = ask(ask_alex)
+
+print(result_name)
+
+answer_name = ask(ask_name)
+
+print(answer_name)
+
+# Observation: The model doesn't store previous output about our name.
+
+#----
+# task 7
+
+ask_version = "What is the newest version of Python you know about?"
+
+ask_news = "What happened in the news yesterday?"
+
+answer_ver = ask(ask_version)
+
+answer_news = ask(ask_news)
+
+print(answer_ver)
+print(answer_news)
+
+# Answer: The model has no internet access. It reports that it's training was cut of in the year 2023. The model answers best to it's abilities.
+
+#----
 

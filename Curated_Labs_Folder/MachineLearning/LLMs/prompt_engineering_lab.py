@@ -51,3 +51,69 @@ print(answer4)
 #----
 # task 3
 
+prompt_str = (DATA / "brightline" / "rental_prices.txt").read_text()
+
+question = f"""
+Use the following price list to answer my question.
+
+###
+{prompt_str}
+###
+
+How much does an e-bike cost for 3 days?
+"""
+
+answer5 = ask(question)
+print(answer5)
+
+#----
+# task 4
+
+question_a = f"""
+Here is a bicycle rental price list:
+
+###
+{prompt_str}
+###
+
+List the four bike types as bullet points.
+Do not include prices or explanations.
+"""
+
+answer_a = ask(question_a)
+print(answer_a)
+
+
+question_b = f"""
+Here is a bicycle rental price list:
+
+###
+{prompt_str}
+###
+
+Create a Markdown table with two columns:
+Bike type and Price per day.
+Include all four bike types.
+"""
+
+answer_b = ask(question_b)
+print(answer_b)
+
+
+question_c = f"""
+Here is a bicycle rental price list:
+
+###
+{prompt_str}
+###
+
+Which bike type is the cheapest?
+Answer with only one word.
+"""
+
+answer_c = ask(question_c)
+print(answer_c)
+
+#----
+# task 5
+

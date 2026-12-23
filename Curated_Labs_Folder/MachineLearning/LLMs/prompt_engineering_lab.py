@@ -330,3 +330,187 @@ Task 7 observations:
 - In this experiment, the positive prompt was not clearly better than the negative prompt.
 - Positive instructions provide clearer guidance, but do not guarantee better or more accurate answers.
 """
+
+
+#----
+# task 8: Iterate
+
+# Version 1: Basic prompt - No specific requirements about content or format.
+prompt_v1 = """
+Write a product description for a cargo bike.
+"""
+
+answer_v1 = ask(prompt_v1)
+print("\n--- VERSION 1 ---")
+print(answer_v1)
+
+
+# Version 2: Add the rental price
+# Change: The description must mention the price.
+prompt_v2 = """
+Write a product description for a cargo bike.
+Mention that it costs 45 euro per day to rent.
+"""
+
+answer_v2 = ask(prompt_v2)
+print("\n--- VERSION 2 ---")
+print(answer_v2)
+
+
+# Version 3: Add the target audience and capacity
+# Change: Focus on families and mention two children.
+prompt_v3 = """
+Write a product description for a cargo bike aimed at families.
+Mention that it costs 45 euro per day to rent.
+Explain that the cargo bike can carry two children.
+"""
+
+answer_v3 = ask(prompt_v3)
+print("\n--- VERSION 3 ---")
+print(answer_v3)
+
+
+# Version 4: Specify the exact output format
+# Change: Require exactly three sentences.
+prompt_v4 = """
+Write a product description for a cargo bike aimed at families.
+
+Requirements:
+- Exactly 3 sentences.
+- Mention the rental price of 45 euro per day.
+- Mention that the cargo bike can carry two children.
+- Use friendly, simple language.
+- Do not include a heading or bullet points.
+
+Use only the following facts:
+- The cargo bike costs 45 euro per day.
+- It can carry two children.
+
+Do not invent additional specifications or features.
+"""
+
+answer_v4 = ask(prompt_v4)
+print("\n--- VERSION 4 ---")
+print(answer_v4)
+
+
+# Version 5: Restrict unsupported claims
+# Change: Explicitly prohibit invented product features.
+
+prompt_v5 = """
+You are writing a product description for a bike rental shop.
+
+Verified facts:
+- The cargo bike costs 45 euro per day.
+- The cargo bike can carry two children.
+
+Write exactly 3 sentences.
+
+Requirements:
+- Use only the verified facts above.
+- Use friendly, simple language suitable for families.
+- Do not invent specifications, equipment, comfort
+  features, safety features or environmental claims.
+- Do not make promises about the riding experience.
+- Do not include headings or bullet points.
+
+Before answering, check that every factual claim
+is supported by the verified facts.
+
+Output only the final description.
+"""
+
+answer_v5 = ask(prompt_v5)
+print("\n--- VERSION 5 ---")
+print(answer_v5)
+
+
+# Version 6: Structure each sentence explicitly
+# Change: Assign a specific purpose to each sentence.
+prompt_v6 = """
+Write a product description for a cargo bike.
+
+Verified facts:
+- Rental price: 45 euro per day.
+- Capacity: two children.
+
+Write exactly three sentences:
+
+Sentence 1: Introduce the cargo bike to families.
+Sentence 2: State that it can carry two children.
+Sentence 3: State the rental price of 45 euro per day.
+
+Use friendly, simple language.
+Do not invent additional product features or specifications.
+Do not include headings or bullet points.
+
+Output only the three sentences.
+"""
+
+answer_v6 = ask(prompt_v6)
+print("\n--- VERSION 6 ---")
+print(answer_v6)
+
+
+"""
+Task 8: Prompt iteration - Observations and conclusions
+
+The experiment began with a vague request for a cargo bike product description and developed through six prompt versions.
+
+Version 1:
+The vague prompt produced a lengthy advertisement containing invented technical specifications, including frame materials,
+brakes, gears and carrying capacity. The model filled gaps in the instructions with plausible but unverified information.
+
+Version 2:
+Adding the rental price of 45 euro per day successfully made the model include the correct price. However, the description
+remained unnecessarily long and contained invented specifications.
+
+Version 3:
+Adding families as the target audience and specifying that the bike could carry two children improved the relevance of the
+description. Both the price and capacity were included, but the response remained too long and contained unsupported claims.
+
+Version 4:
+Introducing an exact three-sentence requirement successfully controlled the output length. The model included both required
+facts but continued inventing details about the bike's features.
+
+An additional test introduced the instruction to use only verified facts. Despite this restriction, the model still invented features such as a sturdy frame and comfortable seating.
+
+Version 5:
+Stronger factual constraints reduced unsupported claims.
+The model included both verified facts without inventing additional technical specifications.
+
+However, it produced only two sentences instead of the required three. Factual accuracy improved, but formatting
+compliance decreased.
+
+Version 6:
+The final prompt assigned a specific purpose to each sentence: introduce the bike, describe its capacity and state the price.
+
+The model successfully produced exactly three sentences and included both required facts.
+
+However, it again introduced unsupported descriptions, including a spacious interior, comfortable seating and claims about safety.
+
+The structured instructions improved formatting compliance but did not prevent the model from inventing information.
+
+Overall conclusions:
+The experiment demonstrated that prompt engineering is an iterative process of testing, evaluating and refining instructions.
+
+Increasing specificity generally improved control over the model's responses, but the improvements were not consistent.
+
+The model sometimes followed formatting instructions while inventing information. At other times, it respected factual
+constraints but failed to follow the required output format.
+
+The experiment also revealed that the model tends to generate plausible marketing claims when asked to write promotional text,
+even when those claims are not supported by the provided facts.
+
+A particularly important observation was that adding stronger restrictions did not necessarily produce a better overall result.
+Improving one aspect of the response could coincide with deterioration in another.
+
+The central lesson is that factual accuracy and instruction compliance must be evaluated independently.
+
+Clear instructions, verified facts and structured output requirements can improve reliability, but they do not guarantee
+that every requirement will be satisfied.
+
+Effective prompt engineering therefore requires testing actual outputs rather than assuming that more detailed instructions
+will automatically produce better results.
+"""
+

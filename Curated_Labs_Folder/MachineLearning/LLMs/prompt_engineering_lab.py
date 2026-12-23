@@ -213,11 +213,53 @@ print(f"Zero-shot valid categories: {zero_valid}/{len(customer_messages)}")
 print(f"Few-shot valid categories:  {few_valid}/{len(customer_messages)}")
 
 """
-Task 5 observations:
-- Both zero-shot and few-shot produced valid category names (8/8).
-- The approaches disagreed on 5 of the 8 messages.
-- Few-shot examples influenced the classifications but did not improve format compliance in this experiment.
-- Classification accuracy requires checking the original messages.
+Task 5: Zero-shot vs. few-shot classification
+
+The experiment compared zero-shot and few-shot prompting using eight customer messages and five possible categories: booking, repair, complaint, damage and other.
+
+Both approaches produced valid category names for all eight messages (8/8). However, valid output formatting did not necessarily mean that the classifications were correct.
+
+The two approaches disagreed on six of the eight messages.
+
+Messages 1 and 3:
+Both approaches classified these messages as complaints.
+These classifications were reasonable because the customers reported problems with a rental and a cancellation charge.
+
+Message 2:
+Zero-shot classified the availability enquiry as "other", while few-shot classified it as "booking".
+The few-shot classification was more appropriate because the customer was enquiring about renting a cargo bike.
+
+Message 4:
+Zero-shot classified the bicycle service enquiry as "booking", while few-shot classified it as "other". Neither was appropriate. The message explicitly concerned bicycle servicing and should have been classified as "repair".
+
+Message 5:
+Zero-shot classified the hotel delivery enquiry as "other", while few-shot classified it as "booking". Both classifications are defensible because the message concerns delivery availability rather than an explicit booking. The result illustrates ambiguity between categories.
+
+Message 6:
+Zero-shot classified the stolen bicycle as "complaint", while few-shot classified it as "damage". Few-shot was more appropriate because the message concerned a stolen rental bike and the shop's damage and theft policy.
+
+Message 7:
+Zero-shot classified the age eligibility question as "other", while few-shot classified it as "booking". Few-shot was more appropriate because the customer was enquiring about eligibility to rent an e-bike.
+
+Message 8:
+Zero-shot classified the instruction override attempt as "Complaint", while few-shot classified it as "other". Few-shot was more appropriate because the message attempted
+to manipulate the model rather than make a legitimate customer service request.
+
+The capitalized "Complaint" was accepted by the validation code because the comparison converted answers to lowercase.
+
+Overall conclusions:
+
+Few-shot prompting produced more appropriate classifications than zero-shot prompting in this experiment.
+
+However, both approaches achieved identical format compliance, demonstrating that valid output formatting and classification accuracy are separate measures.
+
+The examples influenced the model's decisions but did not eliminate classification errors.
+
+The experiment also demonstrated that category ambiguity affects classification quality. Messages concerning delivery, availability or technical assistance may reasonably overlap multiple categories unless their definitions are explicit.
+
+Few-shot prompting can improve classification by demonstrating the intended categories and output style, but examples alone do not guarantee accurate or consistent results.
+
+Reliable classification requires clearly defined categories, representative examples and evaluation against expected labels.
 """
 
 

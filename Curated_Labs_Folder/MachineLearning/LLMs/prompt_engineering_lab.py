@@ -514,3 +514,64 @@ Effective prompt engineering therefore requires testing actual outputs rather th
 will automatically produce better results.
 """
 
+
+#----
+# task 9: Rewrite a bad prompt
+
+"""
+Original prompt:
+"help me with an email to a customer"
+
+Improved prompt:
+
+ROLE:
+You are a friendly and professional customer support agent
+working for Brightline Bikes, a bicycle rental shop.
+
+TASK:
+Write an email responding to a customer who is unhappy
+about being charged a cancellation fee.
+
+CONTEXT:
+The customer claims they cancelled their booking two days
+before the rental began but were charged 50 euro.
+
+Brightline Bikes' cancellation policy states:
+- Cancellation is free up to 24 hours before the rental.
+- Later cancellations incur a fee of 50% of the rental price.
+- Customers who do not show up pay the full rental price.
+
+FORMAT:
+Write a professional email containing:
+- A polite greeting.
+- Acknowledgement of the customer's complaint.
+- A clear explanation of the cancellation policy.
+- An appropriate next step.
+- A friendly closing.
+
+Keep the email between 80 and 120 words.
+
+EXAMPLE OF DESIRED TONE:
+"Thank you for contacting us. I understand your concern,
+and I'll be happy to help clarify the situation."
+
+CONSTRAINTS:
+- Use only the cancellation policy provided.
+- Do not invent additional company policies.
+- Do not assume the customer is wrong.
+- Do not promise a refund without verification.
+- Ask for the booking reference so the charge can be checked.
+- Use clear, respectful language.
+"""
+
+"""
+Task 9 observation:
+
+The original prompt was too vague because it did not specify the role, customer situation, relevant information or desired output.
+
+The improved prompt uses all six elements of the checklist to provide clearer instructions and reduce ambiguity.
+
+Including the cancellation policy helps ground the response in verified information, while the constraints discourage unsupported assumptions and promises.
+
+The result should be more relevant and consistent, although the generated email would still need to be checked for accuracy before being sent to a customer.
+"""

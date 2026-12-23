@@ -212,6 +212,90 @@ print("\n--- SUMMARY ---")
 print(f"Zero-shot valid categories: {zero_valid}/{len(customer_messages)}")
 print(f"Few-shot valid categories:  {few_valid}/{len(customer_messages)}")
 
+"""
+Task 5 observations:
+- Both zero-shot and few-shot produced valid category names (8/8).
+- The approaches disagreed on 5 of the 8 messages.
+- Few-shot examples influenced the classifications but did not improve format compliance in this experiment.
+- Classification accuracy requires checking the original messages.
+"""
+
 
 #----
 # task 6:
+
+membership_text = (BRIGHTLINE / "membership.txt").read_text()
+
+# Combine the price list and membership information
+facts = f"""
+Rental prices:
+###
+{prompt_str}
+###
+
+Membership rules:
+###
+{membership_text}
+###
+"""
+
+# Ask for the number only
+question_number = f"""
+Use the following information to answer the question:
+
+{facts}
+
+A member rents 2 e-bikes for 4 days.
+What is the total price?
+
+Answer with only the number.
+"""
+
+answer_number = ask(question_number)
+print("Number only:", answer_number)
+
+# Ask for a step-by-step calculation
+question_steps = f"""
+Use the following information to answer the question:
+
+{facts}
+
+A member rents 2 e-bikes for 4 days.
+What is the total price?
+
+Calculate step by step.
+Show the original price and apply each discount.
+Then give the final total.
+"""
+
+answer_steps = ask(question_steps)
+print("\nStep-by-step answer:")
+print(answer_steps)
+
+# Calculate the correct answer using Python
+daily_price = 35
+number_of_bikes = 2
+number_of_days = 4
+
+original_price = daily_price * number_of_bikes * number_of_days
+
+three_day_discount = original_price * 0.85
+member_discount = three_day_discount * 0.90
+
+print("\nPython calculation:")
+print("Original price:", original_price)
+print("After 15% discount:", three_day_discount)
+print(f"After 10% membership discount: {member_discount:.2f}")
+
+
+"""
+Task 6 observations:
+- The number-only prompt produced different answers across runs.
+- The model did not consistently calculate the discounts correctly.
+- Temperature 0 made the results more predictable.
+- Python confirmed the correct total as 214.20 euro.
+"""
+
+#----
+# task 7:
+

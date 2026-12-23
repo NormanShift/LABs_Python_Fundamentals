@@ -297,5 +297,36 @@ Task 6 observations:
 """
 
 #----
-# task 7:
+# task 7: Say what to do, not only what not to do
 
+# Negative instruction
+question_negative = """
+Explain how e-bike batteries work.
+Don't use technical words.
+"""
+
+answer_negative = ask(question_negative)
+print("\n--- NEGATIVE INSTRUCTION ---")
+print(answer_negative)
+
+# Positive instruction
+question_positive = """
+Explain how e-bike batteries work.
+Use words a 12-year-old understands.
+Compare the battery to something from everyday life.
+"""
+
+answer_positive = ask(question_positive)
+print("\n--- POSITIVE INSTRUCTION ---")
+print(answer_positive)
+
+
+"""
+Task 7 observations:
+- Both prompts produced understandable explanations.
+- The negative prompt used simpler vocabulary than expected and included an everyday analogy without being asked.
+- The positive prompt followed the instruction to include an analogy but introduced more technical terminology.
+- Both responses contained factual inaccuracies.
+- In this experiment, the positive prompt was not clearly better than the negative prompt.
+- Positive instructions provide clearer guidance, but do not guarantee better or more accurate answers.
+"""

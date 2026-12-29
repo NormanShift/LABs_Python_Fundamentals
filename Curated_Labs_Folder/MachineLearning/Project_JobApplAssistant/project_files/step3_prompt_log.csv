@@ -1,0 +1,4 @@
+﻿version,change,valid_ads,total_ads,level_correct,remote_correct,skills_found,skills_expected,split_or_requirements,extra_skills_if_none_expected,score_pct
+v1,Original Step 2 prompt,10,10,4,5,33,33,2,3,77.8
+v2,Add explicit seniority classification rules,10,10,9,6,32,33,2,3,87.0
+v3,Add explicit remote/on-site/hybrid classification rules,10,10,9,10,33,33,2,3,96.3

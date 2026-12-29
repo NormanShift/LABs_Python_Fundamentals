@@ -1,0 +1,3 @@
+﻿version,total_ads,valid,unsupported_skills,unsupported_salaries,unsupported_deadlines,gold_false_positives,removed_skills_by_code,removed_salary_by_code,removed_deadline_by_code
+before_v3,10,10,0,0,1,3,0,0,1
+after_v4,10,10,0,0,0,11,0,0,0

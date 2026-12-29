@@ -1,0 +1,191 @@
+=== 01_greenleaf_junior_python.txt ===
+{
+  "title": "Junior Python Developer",
+  "company": "Greenleaf Logistics",
+  "level": "unknown",
+  "remote": "unknown",
+  "must_have": [
+    "Python",
+    "SQL",
+    "Git"
+  ],
+  "nice_to_have": [
+    "Docker",
+    "experience with REST APIs"
+  ],
+  "salary": null,
+  "deadline": "31 January"
+}
+
+=== 02_lumen_data_analyst.txt ===
+{
+  "title": "Data Analyst",
+  "company": "Lumen Retail",
+  "level": "unknown",
+  "remote": "unknown",
+  "must_have": [
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Python",
+    "R"
+  ],
+  "nice_to_have": [
+    "statistics",
+    "A/B testing"
+  ],
+  "salary": null,
+  "deadline": null
+}
+
+=== 03_cobalt_senior_backend.txt ===
+{
+  "title": "Senior Backend Engineer",
+  "company": "Cobalt Finance",
+  "level": "senior",
+  "remote": "unknown",
+  "must_have": [
+    "Java",
+    "Go",
+    "microservices",
+    "Kubernetes",
+    "security in financial systems"
+  ],
+  "nice_to_have": [],
+  "salary": null,
+  "deadline": null
+}
+
+=== 04_bluepeak_ml_engineer.txt ===
+{
+  "title": "Machine Learning Engineer",
+  "company": "Bluepeak Energy",
+  "level": "unknown",
+  "remote": "hybrid",
+  "must_have": [
+    "Python",
+    "pandas",
+    "scikit-learn",
+    "model deployment"
+  ],
+  "nice_to_have": [
+    "PyTorch",
+    "time series"
+  ],
+  "salary": null,
+  "deadline": "10 February"
+}
+
+=== 05_harbor_it_support.txt ===
+{
+  "title": "IT Support Technician",
+  "company": "Harbor Health Clinic",
+  "level": "unknown",
+  "remote": "unknown",
+  "must_have": [
+    "Windows",
+    "basic networking",
+    "good customer service"
+  ],
+  "nice_to_have": [],
+  "salary": null,
+  "deadline": null
+}
+
+=== 06_pixelforge_junior_web.txt ===
+{
+  "title": "Junior Web Developer",
+  "company": "Pixelforge Studios",
+  "level": "unknown",
+  "remote": "remote",
+  "must_have": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React"
+  ],
+  "nice_to_have": [
+    "Figma",
+    "portfolio of your own projects"
+  ],
+  "salary": null,
+  "deadline": null
+}
+
+=== 07_atlas_ai_chatbot.txt ===
+{
+  "title": "AI Chatbot Developer",
+  "company": "Atlas Learning",
+  "level": "unknown",
+  "remote": "remote",
+  "must_have": [
+    "Python",
+    "experience with LLM APIs",
+    "prompt engineering"
+  ],
+  "nice_to_have": [
+    "RAG",
+    "FastAPI"
+  ],
+  "salary": null,
+  "deadline": null
+}
+
+=== 08_orbit_python_junior_es.txt ===
+{
+  "title": "Desarrollador/a Python Junior",
+  "company": "Orbit Games",
+  "level": "junior",
+  "remote": "hybrid",
+  "must_have": [
+    "Python",
+    "SQL",
+    "Git",
+    "inglés"
+  ],
+  "nice_to_have": [
+    "experiencia con APIs"
+  ],
+  "salary": null,
+  "deadline": "20 de enero"
+}
+
+=== 09_solace_tech_ninja.txt ===
+{
+  "title": "Tech Ninja Wanted!",
+  "company": "Solace Care",
+  "level": "unknown",
+  "remote": "unknown",
+  "must_have": [
+    "energy",
+    "great attitude",
+    "love of technology"
+  ],
+  "nice_to_have": [
+    "problem-solving skills"
+  ],
+  "salary": null,
+  "deadline": null
+}
+
+=== 10_riverbank_bi_developer.txt ===
+{
+  "title": "Business Intelligence Developer",
+  "company": "Riverbank Insurance",
+  "level": "unknown",
+  "remote": "unknown",
+  "must_have": [
+    "SQL",
+    "data modelling",
+    "ETL",
+    "Power BI"
+  ],
+  "nice_to_have": [
+    "Python",
+    "Azure"
+  ],
+  "salary": null,
+  "deadline": "15 February"
+}
+
+Valid JobAd results: 10/10

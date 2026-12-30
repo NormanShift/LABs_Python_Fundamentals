@@ -1,0 +1,17 @@
+Sam Rivera
+1. Desarrollador/a Python Junior (08_orbit_python_junior_es.txt): 4/4 = 100.0%
+   Evidence: Python: Python | SQL: SQL | Git: Git | inglés: English (fluent)
+2. Junior Python Developer (01_greenleaf_junior_python.txt): 3/3 = 100.0%
+   Evidence: Python: Python | SQL: SQL | Git: Git
+3. Machine Learning Engineer (04_bluepeak_ml_engineer.txt): 3/4 = 75.0%
+   Evidence: Python: Python | pandas: pandas | scikit-learn: Churn model: a model in scikit-learn that predicts which webshop customers will leave.
+Solace: N/A (no concrete must-have skills).
+
+Jordan Lee
+1. Data Analyst (02_lumen_data_analyst.txt): 4/4 = 100.0%
+   Evidence: SQL: Course project: analysis of 2 years of sales data with SQL and pandas. | Excel: Excel (advanced: pivot tables, formulas) | Power BI: Sales dashboard in Power BI for my own store, used by the regional manager. | Python or R: Python (pandas, basics)
+2. Desarrollador/a Python Junior (08_orbit_python_junior_es.txt): 3/4 = 75.0%
+   Evidence: Python: Python (pandas, basics) | SQL: Course project: analysis of 2 years of sales data with SQL and pandas. | inglés: English (fluent).
+3. Junior Python Developer (01_greenleaf_junior_python.txt): 2/3 = 66.7%
+   Evidence: Python: Python (pandas, basics) | SQL: Course project: analysis of 2 years of sales data with SQL and pandas.
+Solace: N/A (no concrete must-have skills).

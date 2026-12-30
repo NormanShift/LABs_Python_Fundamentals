@@ -1,0 +1,249 @@
+{
+  "01_greenleaf_junior_python.txt": {
+    "title": "Junior Python Developer",
+    "matches": [
+      {
+        "skill": "Python",
+        "met": false,
+        "evidence": "",
+        "check_reason": "evidence not exact CV substring"
+      },
+      {
+        "skill": "SQL",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "Git",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      }
+    ]
+  },
+  "02_lumen_data_analyst.txt": {
+    "title": "Data Analyst",
+    "matches": [
+      {
+        "skill": "SQL",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "Excel",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "Power BI",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "Python or R",
+        "met": false,
+        "evidence": "",
+        "check_reason": "skill changed by model"
+      }
+    ]
+  },
+  "03_cobalt_senior_backend.txt": {
+    "title": "Senior Backend Engineer",
+    "matches": [
+      {
+        "skill": "Java or Go",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "microservices",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "Kubernetes",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "security in financial systems",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      }
+    ]
+  },
+  "04_bluepeak_ml_engineer.txt": {
+    "title": "Machine Learning Engineer",
+    "matches": [
+      {
+        "skill": "Python",
+        "met": false,
+        "evidence": "",
+        "check_reason": "evidence not exact CV substring"
+      },
+      {
+        "skill": "pandas",
+        "met": false,
+        "evidence": "",
+        "check_reason": "evidence not exact CV substring"
+      },
+      {
+        "skill": "scikit-learn",
+        "met": true,
+        "evidence": "Churn model: a model in scikit-learn that predicts which webshop customers will leave.",
+        "check_reason": "evidence verified"
+      },
+      {
+        "skill": "model deployment",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      }
+    ]
+  },
+  "05_harbor_it_support.txt": {
+    "title": "IT Support Technician",
+    "matches": [
+      {
+        "skill": "Windows",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "basic networking",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "customer service",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      }
+    ]
+  },
+  "06_pixelforge_junior_web.txt": {
+    "title": "Junior Web Developer",
+    "matches": [
+      {
+        "skill": "HTML",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "CSS",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "JavaScript",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "React",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      }
+    ]
+  },
+  "07_atlas_ai_chatbot.txt": {
+    "title": "AI Chatbot Developer",
+    "matches": [
+      {
+        "skill": "Python",
+        "met": false,
+        "evidence": "",
+        "check_reason": "evidence not exact CV substring"
+      },
+      {
+        "skill": "LLM APIs",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "prompt engineering",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      }
+    ]
+  },
+  "08_orbit_python_junior_es.txt": {
+    "title": "Desarrollador/a Python Junior",
+    "matches": [
+      {
+        "skill": "Python",
+        "met": false,
+        "evidence": "",
+        "check_reason": "evidence not exact CV substring"
+      },
+      {
+        "skill": "SQL",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "Git",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "inglés",
+        "met": true,
+        "evidence": "English (fluent)",
+        "check_reason": "evidence verified"
+      }
+    ]
+  },
+  "09_solace_tech_ninja.txt": {
+    "title": "Tech Ninja",
+    "matches": []
+  },
+  "10_riverbank_bi_developer.txt": {
+    "title": "Business Intelligence Developer",
+    "matches": [
+      {
+        "skill": "SQL",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "data modelling",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "ETL",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      },
+      {
+        "skill": "Power BI",
+        "met": false,
+        "evidence": "",
+        "check_reason": "model found no support"
+      }
+    ]
+  }
+}

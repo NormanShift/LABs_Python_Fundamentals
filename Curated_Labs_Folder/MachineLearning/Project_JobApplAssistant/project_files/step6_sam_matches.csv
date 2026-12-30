@@ -1,0 +1,34 @@
+﻿file,title,skill,met,evidence,check_reason
+01_greenleaf_junior_python.txt,Junior Python Developer,Python,False,,evidence not exact CV substring
+01_greenleaf_junior_python.txt,Junior Python Developer,SQL,False,,model found no support
+01_greenleaf_junior_python.txt,Junior Python Developer,Git,False,,model found no support
+02_lumen_data_analyst.txt,Data Analyst,SQL,False,,model found no support
+02_lumen_data_analyst.txt,Data Analyst,Excel,False,,model found no support
+02_lumen_data_analyst.txt,Data Analyst,Power BI,False,,model found no support
+02_lumen_data_analyst.txt,Data Analyst,Python or R,False,,skill changed by model
+03_cobalt_senior_backend.txt,Senior Backend Engineer,Java or Go,False,,model found no support
+03_cobalt_senior_backend.txt,Senior Backend Engineer,microservices,False,,model found no support
+03_cobalt_senior_backend.txt,Senior Backend Engineer,Kubernetes,False,,model found no support
+03_cobalt_senior_backend.txt,Senior Backend Engineer,security in financial systems,False,,model found no support
+04_bluepeak_ml_engineer.txt,Machine Learning Engineer,Python,False,,evidence not exact CV substring
+04_bluepeak_ml_engineer.txt,Machine Learning Engineer,pandas,False,,evidence not exact CV substring
+04_bluepeak_ml_engineer.txt,Machine Learning Engineer,scikit-learn,True,Churn model: a model in scikit-learn that predicts which webshop customers will leave.,evidence verified
+04_bluepeak_ml_engineer.txt,Machine Learning Engineer,model deployment,False,,model found no support
+05_harbor_it_support.txt,IT Support Technician,Windows,False,,model found no support
+05_harbor_it_support.txt,IT Support Technician,basic networking,False,,model found no support
+05_harbor_it_support.txt,IT Support Technician,customer service,False,,model found no support
+06_pixelforge_junior_web.txt,Junior Web Developer,HTML,False,,model found no support
+06_pixelforge_junior_web.txt,Junior Web Developer,CSS,False,,model found no support
+06_pixelforge_junior_web.txt,Junior Web Developer,JavaScript,False,,model found no support
+06_pixelforge_junior_web.txt,Junior Web Developer,React,False,,model found no support
+07_atlas_ai_chatbot.txt,AI Chatbot Developer,Python,False,,evidence not exact CV substring
+07_atlas_ai_chatbot.txt,AI Chatbot Developer,LLM APIs,False,,model found no support
+07_atlas_ai_chatbot.txt,AI Chatbot Developer,prompt engineering,False,,model found no support
+08_orbit_python_junior_es.txt,Desarrollador/a Python Junior,Python,False,,evidence not exact CV substring
+08_orbit_python_junior_es.txt,Desarrollador/a Python Junior,SQL,False,,model found no support
+08_orbit_python_junior_es.txt,Desarrollador/a Python Junior,Git,False,,model found no support
+08_orbit_python_junior_es.txt,Desarrollador/a Python Junior,inglés,True,English (fluent),evidence verified
+10_riverbank_bi_developer.txt,Business Intelligence Developer,SQL,False,,model found no support
+10_riverbank_bi_developer.txt,Business Intelligence Developer,data modelling,False,,model found no support
+10_riverbank_bi_developer.txt,Business Intelligence Developer,ETL,False,,model found no support
+10_riverbank_bi_developer.txt,Business Intelligence Developer,Power BI,False,,model found no support

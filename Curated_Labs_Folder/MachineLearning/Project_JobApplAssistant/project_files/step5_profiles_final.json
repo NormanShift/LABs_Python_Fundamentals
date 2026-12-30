@@ -1,0 +1,57 @@
+{
+  "sam_rivera": {
+    "name": "Sam Rivera",
+    "skills": [
+      "Python",
+      "SQL",
+      "Git",
+      "pandas",
+      "scikit-learn",
+      "Flask",
+      "REST APIs (requests)",
+      "basic Docker",
+      "MongoDB"
+    ],
+    "experience": [
+      {
+        "role": "Warehouse team leader",
+        "place": "FastFreight",
+        "years": "2021-2025"
+      },
+      {
+        "role": "Warehouse worker",
+        "place": "FastFreight",
+        "years": "2019-2021"
+      }
+    ],
+    "education": [
+      "2026: IT and AI development programme (1 year)."
+    ]
+  },
+  "jordan_lee": {
+    "name": "Jordan Lee",
+    "skills": [
+      "Excel (advanced: pivot tables, formulas)",
+      "SQL",
+      "Power BI",
+      "Python (pandas, basics)",
+      "presenting to groups"
+    ],
+    "experience": [
+      {
+        "role": "Store manager",
+        "place": "Corner Market Group",
+        "years": "2019-2025"
+      },
+      {
+        "role": "Sales assistant",
+        "place": "Corner Market Group",
+        "years": "2016-2019"
+      }
+    ],
+    "education": [
+      "2025: Data analysis course (6 months).",
+      "2016: Bachelor in Business Administration."
+    ]
+  }
+}

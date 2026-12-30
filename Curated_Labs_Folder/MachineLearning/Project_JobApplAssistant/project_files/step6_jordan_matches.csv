@@ -1,0 +1,34 @@
+﻿file,title,skill,met,evidence,check_reason
+01_greenleaf_junior_python.txt,Junior Python Developer,Python,True,"pandas, basics",model evidence verified
+01_greenleaf_junior_python.txt,Junior Python Developer,SQL,True,Course project: analysis of 2 years of sales data with SQL and pandas.,model evidence verified
+01_greenleaf_junior_python.txt,Junior Python Developer,Git,False,,model unsupported or quotation invalid
+02_lumen_data_analyst.txt,Data Analyst,SQL,True,Course project: analysis of 2 years of sales data with SQL and pandas.,model evidence verified
+02_lumen_data_analyst.txt,Data Analyst,Excel,True,"Excel (advanced: pivot tables, formulas)",model evidence verified
+02_lumen_data_analyst.txt,Data Analyst,Power BI,True,"Sales dashboard in Power BI for my own store, used by the regional manager.",model evidence verified
+02_lumen_data_analyst.txt,Data Analyst,Python or R,True,"Python (pandas, basics)",model evidence verified
+03_cobalt_senior_backend.txt,Senior Backend Engineer,Java or Go,False,,model unsupported or quotation invalid
+03_cobalt_senior_backend.txt,Senior Backend Engineer,microservices,False,,model unsupported or quotation invalid
+03_cobalt_senior_backend.txt,Senior Backend Engineer,Kubernetes,False,,model unsupported or quotation invalid
+03_cobalt_senior_backend.txt,Senior Backend Engineer,security in financial systems,False,,model unsupported or quotation invalid
+04_bluepeak_ml_engineer.txt,Machine Learning Engineer,Python,True,"pandas, basics",model evidence verified
+04_bluepeak_ml_engineer.txt,Machine Learning Engineer,pandas,True,"Python (pandas, basics)",model evidence verified
+04_bluepeak_ml_engineer.txt,Machine Learning Engineer,scikit-learn,False,,model unsupported or quotation invalid
+04_bluepeak_ml_engineer.txt,Machine Learning Engineer,model deployment,False,,model unsupported or quotation invalid
+05_harbor_it_support.txt,IT Support Technician,Windows,False,,model unsupported or quotation invalid
+05_harbor_it_support.txt,IT Support Technician,basic networking,False,,model unsupported or quotation invalid
+05_harbor_it_support.txt,IT Support Technician,customer service,False,,model unsupported or quotation invalid
+06_pixelforge_junior_web.txt,Junior Web Developer,HTML,False,,model unsupported or quotation invalid
+06_pixelforge_junior_web.txt,Junior Web Developer,CSS,False,,model unsupported or quotation invalid
+06_pixelforge_junior_web.txt,Junior Web Developer,JavaScript,False,,model unsupported or quotation invalid
+06_pixelforge_junior_web.txt,Junior Web Developer,React,False,,model unsupported or quotation invalid
+07_atlas_ai_chatbot.txt,AI Chatbot Developer,Python,True,"pandas, basics",model evidence verified
+07_atlas_ai_chatbot.txt,AI Chatbot Developer,LLM APIs,False,,model unsupported or quotation invalid
+07_atlas_ai_chatbot.txt,AI Chatbot Developer,prompt engineering,False,,model unsupported or quotation invalid
+08_orbit_python_junior_es.txt,Desarrollador/a Python Junior,Python,True,"pandas, basics",model evidence verified
+08_orbit_python_junior_es.txt,Desarrollador/a Python Junior,SQL,True,Course project: analysis of 2 years of sales data with SQL and pandas.,model evidence verified
+08_orbit_python_junior_es.txt,Desarrollador/a Python Junior,Git,False,,model unsupported or quotation invalid
+08_orbit_python_junior_es.txt,Desarrollador/a Python Junior,inglés,True,English (fluent).,model evidence verified
+10_riverbank_bi_developer.txt,Business Intelligence Developer,SQL,True,Course project: analysis of 2 years of sales data with SQL and pandas.,model evidence verified
+10_riverbank_bi_developer.txt,Business Intelligence Developer,data modelling,False,,model unsupported or quotation invalid
+10_riverbank_bi_developer.txt,Business Intelligence Developer,ETL,False,,model unsupported or quotation invalid
+10_riverbank_bi_developer.txt,Business Intelligence Developer,Power BI,True,"Sales dashboard in Power BI for my own store, used by the regional manager.",model evidence verified

@@ -1,0 +1,7 @@
+﻿version,change,candidate,job_file,word_count,within_200_words,generated,error
+v1,"Baseline: role, task, context, format and grounding",Sam Rivera,08_orbit_python_junior_es.txt,262,False,True,
+v1,"Baseline: role, task, context, format and grounding",Jordan Lee,02_lumen_data_analyst.txt,284,False,True,
+v2,Add word limit and matching-skill evidence rule,Sam Rivera,08_orbit_python_junior_es.txt,202,False,True,
+v2,Add word limit and matching-skill evidence rule,Jordan Lee,02_lumen_data_analyst.txt,180,True,True,
+v3,Add same-language rule and explicit final self-review,Sam Rivera,08_orbit_python_junior_es.txt,154,True,True,
+v3,Add same-language rule and explicit final self-review,Jordan Lee,02_lumen_data_analyst.txt,171,True,True,

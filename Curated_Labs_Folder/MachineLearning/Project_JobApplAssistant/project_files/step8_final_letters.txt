@@ -1,0 +1,32 @@
+Sam Rivera | Desarrollador/a Python Junior | 08_orbit_python_junior_es.txt
+DRAFT - not fact-checked (Step 9)
+
+Estimado equipo de Orbit Games,
+
+Me dirijo a ustedes para expresar mi interés en el puesto de Desarrollador/a Python Junior en su equipo de herramientas internas. Me gustaría destacar que tengo experiencia en la programación en Python, SQL y Git, lo que me permite trabajar de manera eficiente en proyectos de desarrollo de software.
+
+En particular, he trabajado con Python en proyectos como el sistema de reservas de libros, donde utilicé la biblioteca Flask para crear una aplicación web con una base de datos SQL. Además, tengo experiencia con Git, lo que me permite colaborar de manera efectiva con el equipo.
+
+Me emociona la oportunidad de unirme a su equipo y contribuir con mis habilidades en el desarrollo de juegos para móviles. Estoy ansioso por aprender y crecer en mi carrera como desarrollador.
+
+Agradezco la oportunidad de considerar mi solicitud. Espero con interés la oportunidad de discutir mi candidatura con ustedes.
+
+Atentamente,
+Sam Rivera
+
+
+Jordan Lee | Data Analyst | 02_lumen_data_analyst.txt
+DRAFT - not fact-checked (Step 9)
+
+Estimado/a Director/a de Venta de Lumen Retail,
+
+Me dirijo a usted con el fin de expresar mi interés en el puesto de Data Analyst en Lumen Retail. Con seis años de experiencia como gerente de tienda, estoy ansioso por aplicar mis habilidades en análisis de datos de manera más intensiva.
+
+He desarrollado habilidades en SQL, que utilicé en mi curso de análisis de datos, donde analicé dos años de datos de ventas. Además, tengo experiencia con Excel, donde utilicé pivot tables y fórmulas avanzadas para planificar la gestión de mi propia tienda. También he creado un dashboard de ventas en Power BI para mi región, que fue utilizado por el gerente regional.
+
+Me gustaría destacar que tengo experiencia en presentación de resultados a grupos, lo que creo que sería un activo valioso en este puesto. Estoy emocionado de unirme a su equipo y contribuir a la toma de decisiones informadas.
+
+Agradezco la oportunidad de considerarme para este puesto y espero la oportunidad de discutir mi candidatura con usted.
+
+Atentamente,
+Jordan Lee

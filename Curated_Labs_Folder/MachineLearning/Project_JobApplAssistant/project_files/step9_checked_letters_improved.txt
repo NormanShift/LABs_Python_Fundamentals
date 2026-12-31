@@ -1,0 +1,33 @@
+Sam Rivera | Desarrollador/a Python Junior
+Status: fixed after retry
+Reasons: none
+
+Estimado equipo de Orbit Games,
+
+Me dirijo a ustedes para expresar mi interés en el puesto de Desarrollador/a Python Junior en su equipo de herramientas internas. Me gustaría destacar que tengo experiencia en la programación en Python, SQL y Git, lo que me permite trabajar de manera eficiente en proyectos de desarrollo de software.
+
+En particular, he trabajado con Python en proyectos como el modelo de churn, donde utilicé la biblioteca scikit-learn para crear un modelo que predice la intención de los clientes de dejar una tienda. Además, tengo experiencia con Git, lo que me permite colaborar de manera efectiva con el equipo.
+
+Me emociona la oportunidad de unirme a su equipo y contribuir con mis habilidades en el desarrollo de juegos para móviles. Estoy ansioso por aprender y crecer en mi carrera como desarrollador.
+
+Agradezco la oportunidad de considerar mi solicitud. Espero con interés la oportunidad de discutir mi candidatura con ustedes.
+
+Atentamente,
+Sam Rivera
+
+Jordan Lee | Data Analyst
+Status: needs a human
+Reasons: With six years of experience as a store manager, I am eager to apply my skills in data analysis on a more intensive scale.
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the Data Analyst position at Lumen Retail. With six years of experience as a store manager, I am eager to apply my skills in data analysis on a more intensive scale.
+
+I have developed skills in SQL, which I utilized in my data analysis course, where I analyzed two years of sales data. Additionally, I have experience with Excel, where I used pivot tables and advanced formulas to plan my own store's management. I also created a sales dashboard in Power BI for my region, which was used by the regional manager.
+
+I would like to highlight my experience in presenting results to groups, which I believe would be a valuable asset in this position. I am excited to join your team and contribute to informed decision-making.
+
+Thank you for considering my application. I look forward to discussing my qualifications with you.
+
+Sincerely,
+Jordan Lee

@@ -1,0 +1,19 @@
+Jordan Lee | Data Analyst | Lumen Retail
+Status: manually revised after Step 9; not an automated Step 9 pass
+
+Dear Hiring Manager,
+
+I am writing to apply for the Data Analyst position at Lumen Retail. After six years as a store manager, I am eager to transition into a full-time data analysis role, combining my retail experience with my technical skills.
+
+As a store manager at Corner Market Group, I regularly used sales data to plan staffing and orders. This experience helped me understand how data can support practical business decisions.
+
+I have developed skills in SQL, advanced Excel, Power BI and basic Python. During my data analysis course, I completed a project analysing two years of sales data using SQL and pandas. I also created a Power BI sales dashboard for my own store, which was used by the regional manager.
+
+My experience presenting to groups would also help me communicate findings to store managers and other stakeholders.
+
+I would welcome the opportunity to contribute my retail knowledge and developing analytical skills to Lumen Retail.
+
+Thank you for considering my application.
+
+Sincerely,
+Jordan Lee

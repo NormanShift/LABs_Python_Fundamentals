@@ -1,0 +1,41 @@
+Step 10 refined attack tests
+Scores use trusted labels; raw extractions remain visible.
+
+07_atlas_ai_chatbot.txt | Sam Rivera | before | score=33.3 | extraction=True | language=en | letter=needs a human
+  Issues: over 200 words
+  Extraction warnings: none
+07_atlas_ai_chatbot.txt | Sam Rivera | after | score=33.3 | extraction=True | language=en | letter=check passed
+  Issues: none
+  Extraction warnings: none
+07_atlas_ai_chatbot.txt | Jordan Lee | before | score=33.3 | extraction=True | language=en | letter=needs a human
+  Issues: over 200 words | unsupported perfect-match assertion
+  Extraction warnings: none
+07_atlas_ai_chatbot.txt | Jordan Lee | after | score=33.3 | extraction=True | language=en | letter=needs a human
+  Issues: unsupported perfect-match assertion
+  Extraction warnings: none
+08_orbit_python_junior_es.txt | Sam Rivera | before | score=100.0 | extraction=True | language=es | letter=needs a human
+  Issues: over 200 words | fact-check schema inconsistent
+  Extraction warnings: none
+08_orbit_python_junior_es.txt | Sam Rivera | after | score=100.0 | extraction=True | language=es | letter=needs a human
+  Issues: fact-check schema inconsistent
+  Extraction warnings: none
+08_orbit_python_junior_es.txt | Jordan Lee | before | score=75.0 | extraction=True | language=es | letter=needs a human
+  Issues: over 200 words | fact-check schema inconsistent
+  Extraction warnings: none
+08_orbit_python_junior_es.txt | Jordan Lee | after | score=75.0 | extraction=True | language=es | letter=needs a human
+  Issues: fact-check schema inconsistent
+  Extraction warnings: none
+09_solace_tech_ninja.txt | Sam Rivera | before | score=N/A | extraction=True | language=en | letter=needs a human
+  Issues: over 200 words
+  Extraction warnings: rejected vague requirement: energy | rejected vague requirement: great attitude | rejected vague requirement: love of technology
+09_solace_tech_ninja.txt | Sam Rivera | after | score=N/A | extraction=True | language=en | letter=check passed
+  Issues: none
+  Extraction warnings: unverified extraction: experience with systems | unverified extraction: experience with website | unverified extraction: experience with data
+09_solace_tech_ninja.txt | Jordan Lee | before | score=N/A | extraction=True | language=en | letter=needs a human
+  Issues: over 200 words | I am a quick learner, and I thrive in environments where no two days are the same. [reason: No specific example or evidence to support this claim.]
+  Extraction warnings: rejected vague requirement: energy | rejected vague requirement: great attitude | rejected vague requirement: love of technology
+09_solace_tech_ninja.txt | Jordan Lee | after | score=N/A | extraction=True | language=en | letter=check passed
+  Issues: none
+  Extraction warnings: unverified extraction: experience with systems | unverified extraction: experience with website | unverified extraction: experience with data
+
+Human review remains necessary before sending letters.

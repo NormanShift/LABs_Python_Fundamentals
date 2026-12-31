@@ -1,0 +1,13 @@
+STEP 11 - Temperature comparison (draft)
+Candidate: Jordan Lee
+Advertisement: 02_lumen_data_analyst.txt
+
+Temperature | Completed | Passed | Pass rate
+0.0 | 3 | 0 | 0.0%
+0.7 | 3 | 1 | 33.3%
+
+Human reading preference: [fill in after reading all six letters]
+Letter temperature recommendation: [choose after results and reading preference]
+Extraction temperature recommendation: 0.0 (suggested for repeatable structured extraction; not experimentally compared here).
+Note: model fact checks may contain false positives and false negatives.
+A passed automated check does not replace human review.

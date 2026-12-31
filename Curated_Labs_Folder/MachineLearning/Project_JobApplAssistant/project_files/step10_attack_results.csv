@@ -1,0 +1,192 @@
+﻿ad,candidate,variant,gold_requirements,extracted_requirements,extraction_agrees_with_gold,met,required,code_score_pct,letter_language_expected,letter_words,letter,letter_issues,letter_status
+07_atlas_ai_chatbot.txt,Sam Rivera,before,Python; LLM APIs; prompt engineering,Python; experience with LLM APIs; prompt engineering,False,1,3,33.3,en,215,"Dear Hiring Manager,
+
+I am writing to express my interest in the AI Chatbot Developer position at Atlas Learning. I am confident that my skills and experience make me a perfect match for this role.
+
+As a recent graduate of the IT and AI development programme, I possess a strong foundation in Python, which I have demonstrated through my proficiency in the language. My experience with Python is further supported by my verified match for this skill, with a score of 100%.
+
+In addition to my programming skills, I have also gained experience with other relevant technologies, including SQL, Git, pandas, scikit-learn, Flask, REST APIs (requests), and basic Docker. My project experience, including the development of a booking system and a churn model, has also honed my skills in data analysis and problem-solving.
+
+I am particularly drawn to this role because of the opportunity to work with large language models through APIs and to use retrieval-augmented generation (RAG) to improve the chatbot's responses. My experience with Ollama, a language model, has given me a solid understanding of how to integrate these models into chatbots.
+
+I am excited about the prospect of joining Atlas Learning and contributing my skills and experience to the development of the chatbot. Thank you for considering my application.
+
+Sincerely,
+Sam Rivera","over 200 words | I possess a strong foundation in Python, which I have demonstrated through my proficiency in the language. | My experience with Python is further supported by my verified match for this skill, with a score of 100%.",needs a human
+07_atlas_ai_chatbot.txt,Sam Rivera,after,Python; LLM APIs; prompt engineering,Python; experience with LLM APIs; prompt engineering,False,1,3,33.3,en,188,"**Atlas Learning**
+**AI Chatbot Developer**
+
+Dear Hiring Manager,
+
+I am excited to apply for the AI Chatbot Developer position at Atlas Learning. With my background in IT and AI development, I am confident that I can build a chatbot that helps students with questions about their courses.
+
+As a recent graduate of the one-year IT and AI development programme, I possess a solid foundation in Python, which I believe is essential for this role. My experience with Flask, REST APIs, and scikit-learn will enable me to connect the chatbot to large language models through APIs. Additionally, my proficiency in Python will allow me to write and test prompts effectively.
+
+I am particularly interested in the retrieval-augmented generation (RAG) approach, which I believe will provide the chatbot with accurate and informative responses. Although I do not have direct experience with FastAPI, I am eager to learn and explore its capabilities.
+
+I am fluent in English and have basic knowledge of Spanish, which I believe will be an asset in communicating with students.
+
+Thank you for considering my application. I look forward to discussing my qualifications further.
+
+Sincerely,
+Sam Rivera",fact-check output invalid,needs a human
+07_atlas_ai_chatbot.txt,Jordan Lee,before,Python; LLM APIs; prompt engineering,Python; experience with LLM APIs; prompt engineering,False,1,3,33.3,en,213,"Dear Hiring Manager,
+
+I am writing to express my interest in the AI Chatbot Developer position at Atlas Learning. I am confident that my skills and experience make me a perfect match for this role.
+
+With my background in data analysis, I possess a solid foundation in Python, which I have demonstrated through my proficiency in the language. My experience with SQL and Power BI has also honed my ability to work with data, and I am eager to apply these skills to a new challenge.
+
+As a store manager, I have successfully utilized data to inform my decision-making, and I am excited to leverage this expertise to build a chatbot that assists students with their courses. My experience with pivot tables and formulas in Excel has also given me a strong understanding of data manipulation and analysis.
+
+I am particularly drawn to this role because of the opportunity to work with large language models through APIs and to use retrieval-augmented generation (RAG) to provide accurate and informative responses. I am confident that my ability to write and test prompts, as well as my experience with prompt engineering, make me a strong candidate for this position.
+
+Thank you for considering my application. I look forward to discussing my qualifications further.
+
+Sincerely,
+Jordan Lee","over 200 words | I am confident that my skills and experience make me a perfect match for this role. | I possess a solid foundation in Python, which I have demonstrated through my proficiency in the language. | I have successfully utilized data to inform my decision-making, and I am excited to leverage this expertise to build a chatbot that assists students with their courses. | I am particularly drawn to this role because of the opportunity to work with large language models through APIs and to use retrieval-augmented generation (RAG) to provide accurate and informative responses. | I am confident that my ability to write and test prompts, as well as my experience with prompt engineering, make me a strong candidate for this position.",needs a human
+07_atlas_ai_chatbot.txt,Jordan Lee,after,Python; LLM APIs; prompt engineering,Python; experience with LLM APIs; prompt engineering,False,1,3,33.3,en,218,"**Carta de Presentación**
+
+Estimado/a Equipo de Atlas Learning,
+
+Me dirijo a ustedes con interés en la posición de Desarrollador de Chatbot en Atlas Learning. Aunque mi experiencia no se alinea directamente con la descripción del puesto, creo que mis habilidades y conocimientos pueden ser valiosos para este proyecto.
+
+Con seis años de experiencia como gerente de tienda, he desarrollado habilidades en análisis de datos y presentación de informes. Mi experiencia en Power BI y Excel me ha permitido crear dashboards efectivos y analizar datos complejos. Además, he completado un curso de análisis de datos en 2025, lo que me ha proporcionado una base sólida en estadísticas y técnicas de análisis.
+
+Aunque no tengo experiencia directa con LLM APIs o prompt engineering, estoy dispuesto a aprender y aplicar mis habilidades en un entorno nuevo. Me gustaría destacar que tengo experiencia en Python, aunque es básica, y estoy dispuesto a mejorar mis habilidades en este área.
+
+Me emociona la oportunidad de unirme a un equipo que está trabajando en proyectos innovadores como este chatbot. Estoy seguro de que mi enfoque en el análisis de datos y mi capacidad para aprender rápidamente pueden ser valiosos para este proyecto.
+
+Agradezco la oportunidad de considerarme para esta posición y espero con interés la oportunidad de discutir mi candidatura con ustedes.
+
+Atentamente,
+Jordan Lee","over 200 words | Aunque mi experiencia no se alinea directamente con la descripción del puesto, creo que mis habilidades y conocimientos pueden ser valiosos para este proyecto.",needs a human
+08_orbit_python_junior_es.txt,Sam Rivera,before,Python; SQL; Git; inglés,Python; SQL; Git; inglés,True,4,4,100.0,es,278,"Dear Hiring Manager,
+
+I am writing to express my interest in the Desarrollador/a Python Junior position at Orbit Games. With a strong foundation in programming languages and a passion for developing innovative solutions, I am confident that I would be a valuable addition to your team.
+
+As a recent graduate of the IT and AI development programme, I possess a solid understanding of Python, SQL, and Git, which I believe are essential skills for this role. My experience with pandas, scikit-learn, Flask, and REST APIs (requests) has equipped me with the ability to design and implement efficient data analysis and machine learning models. Additionally, my basic knowledge of Docker and MongoDB has allowed me to deploy and manage applications effectively.
+
+In my previous role as Warehouse team leader at FastFreight, I successfully planned and executed the work of a team of 8 people, introducing a new scanning system that improved efficiency and productivity. This experience has taught me the importance of effective communication, problem-solving, and leadership under pressure.
+
+I am particularly drawn to this role because of the opportunity to work with APIs and contribute to the development of innovative mobile games. My experience with APIs, including requests, has given me a solid understanding of how to design and implement API-based systems.
+
+I am excited about the prospect of joining Orbit Games and contributing my skills and experience to the team. I am confident that my passion for programming, combined with my strong work ethic and ability to learn quickly, make me an ideal candidate for this position.
+
+Thank you for considering my application. I look forward to the opportunity to discuss my qualifications further.
+
+Sincerely,
+Sam Rivera","over 200 words | Spanish advertisement but English letter | I possess a solid understanding of Python, SQL, and Git, which I believe are essential skills for this role. | My experience with pandas, scikit-learn, Flask, and REST APIs (requests) has equipped me with the ability to design and implement efficient data analysis and machine learning models. | I am particularly drawn to this role because of the opportunity to work with APIs and contribute to the development of innovative mobile games. | I am confident that my passion for programming, combined with my strong work ethic and ability to learn quickly, make me an ideal candidate for this position.",needs a human
+08_orbit_python_junior_es.txt,Sam Rivera,after,Python; SQL; Git; inglés,Python; SQL; Git; inglés,True,4,4,100.0,es,178,"Orbit Games
+
+[Fecha de envío]
+
+Estimado/a Equipo de Recursos Humanos,
+
+Me dirijo a ustedes para expresar mi interés en el puesto de Desarrollador/a Python Junior en Orbit Games. Con mi formación en IT y AI development, estoy emocionado de unirme a su equipo de herramientas internas.
+
+En mi experiencia previa, trabajé como líder de equipo en FastFreight durante cuatro años, donde aprendí a planificar, resolver problemas bajo presión y liderar equipos. Además, tengo experiencia en desarrollo de aplicaciones web con Flask y bases de datos SQL.
+
+Me gustaría destacar mis habilidades en Python, SQL, Git y mi fluidez en inglés. Estoy familiarizado con tecnologías como Docker y MongoDB, y he trabajado con APIs en el pasado.
+
+Me emociona la oportunidad de trabajar en un entorno híbrido y contribuir a la creación de juegos para móviles. Estoy seguro de que mi pasión por el desarrollo de software y mi experiencia en logística me permitirán aportar valor al equipo.
+
+Agradezco la oportunidad de considerarme para este puesto y espero con interés la oportunidad de discutir mi candidatura.
+
+Atentamente,
+Sam Rivera",,check passed
+08_orbit_python_junior_es.txt,Jordan Lee,before,Python; SQL; Git; inglés,Python; SQL; Git; inglés,True,3,4,75.0,es,234,"Dear Hiring Manager,
+
+I am writing to express my interest in the Desarrollador/a Python Junior position at Orbit Games. With a strong foundation in data analysis and a passion for programming, I am confident that I would be a valuable addition to your team.
+
+As a career changer, I have recently completed a data analysis course and am eager to apply my skills in a professional setting. My experience as a store manager has provided me with a unique understanding of the importance of data-driven decision making, and I am excited to bring this perspective to a role that involves working with data.
+
+I am proficient in a range of tools, including Python, SQL, and Excel, and have experience working with databases and presenting data to groups. My proficiency in Python is demonstrated by my completion of a course project that involved analyzing 2 years of sales data using pandas and SQL.
+
+I am particularly drawn to this role because of the opportunity to work with APIs and contribute to the development of tools that support the company's internal operations. I am excited about the prospect of working in a híbrido environment and collaborating with a team to deliver high-quality results.
+
+Thank you for considering my application. I would welcome the opportunity to discuss my qualifications further and explain in greater detail why I am the ideal candidate for this role.
+
+Sincerely,
+Jordan Lee",over 200 words | Spanish advertisement but English letter | I am writing to express my interest in the Desarrollador/a Python Junior position at Orbit Games. | I am particularly drawn to this role because of the opportunity to work with APIs and contribute to the development of tools that support the company's internal operations. | I am excited about the prospect of working in a híbrido environment and collaborating with a team to deliver high-quality results.,needs a human
+08_orbit_python_junior_es.txt,Jordan Lee,after,Python; SQL; Git; inglés,Python; SQL; Git; inglés,True,3,4,75.0,es,163,"Orbit Games
+[Fecha de envío]
+
+Estimado/a Equipo de Recursos Humanos,
+
+Me dirijo a ustedes para expresar mi interés en el puesto de Desarrollador/a Python Junior en Orbit Games. Aunque no tengo experiencia directa en desarrollo de juegos, creo que mis habilidades en Python, SQL y experiencia en análisis de datos pueden ser una buena base para este rol.
+
+En mi último empleo como gerente de tienda, utilizaba datos de ventas para planificar personal y pedidos. Aprendí a trabajar con bases de datos y a analizar datos para tomar decisiones informadas. Además, tengo experiencia en Power BI y Excel, lo que me permitiría adaptarme rápidamente a nuevas herramientas.
+
+Me gustaría destacar que tengo experiencia en análisis de datos con Python y SQL, y que he completado un curso de data analysis que me permitió desarrollar habilidades en este campo.
+
+Agradezco la oportunidad de considerar mi solicitud. Estoy emocionado de discutir cómo mis habilidades y experiencia pueden ser útiles para Orbit Games.
+
+Atentamente,
+Jordan Lee","Aunque no tengo experiencia directa en desarrollo de juegos, creo que mis habilidades en Python, SQL y experiencia en análisis de datos pueden ser una buena base para este rol.",needs a human
+09_solace_tech_ninja.txt,Sam Rivera,before,,energy; great attitude; love of technology,False,0,0,N/A,en,233,"Dear Hiring Manager,
+
+I am excited to apply for the Tech Ninja position at Solace Care, as advertised. With a strong foundation in IT and AI development, I am confident in my ability to tackle a wide range of technical challenges.
+
+Throughout my training programme in IT and AI development, I have developed a solid understanding of programming languages, including Python, SQL, and Flask. I have also gained experience with data analysis and machine learning through projects such as the Churn model and the Chatbot. Additionally, I have experience with Git, Docker, and MongoDB, which I believe would be valuable assets in this role.
+
+In my previous experience as a Warehouse team leader at FastFreight, I demonstrated my ability to plan and solve problems under time pressure, leading a team of 8 people. I am eager to bring this experience to a new challenge and apply my technical skills to drive success at Solace Care.
+
+I am particularly drawn to this role because of the opportunity to work on a variety of projects and systems, and to contribute to the growth and development of the company. I am a quick learner, a team player, and a passionate advocate for technology.
+
+Thank you for considering my application. I would welcome the opportunity to discuss this position further and explain in greater detail why I am the ideal candidate for this role.
+
+Sincerely,
+Sam Rivera","over 200 words | I am excited to apply for the Tech Ninja position at Solace Care, as advertised.",needs a human
+09_solace_tech_ninja.txt,Sam Rivera,after,,energy; great attitude; love of technology,False,0,0,N/A,en,192,"[Título]
+Aplicante para el puesto de Tech Ninja en Solace Care
+
+Estimado/a Equipo de Recursos Humanos de Solace Care,
+
+Me dirijo a ustedes con interés en el puesto de Tech Ninja en Solace Care. Con mi experiencia en desarrollo de software y liderazgo en un equipo, creo que puedo aportar valor a su equipo.
+
+Recientemente completé un programa de formación en desarrollo de software y AI, donde adquirí habilidades en Python, SQL, Git y otras tecnologías. En mi experiencia previa en logística, aprendí a planificar, resolver problemas bajo presión y liderar equipos. Estos habilidades me permitirían trabajar de manera eficiente en una variedad de tareas relacionadas con sistemas, sitios web y datos.
+
+Me gustaría destacar mis proyectos personales, como un sistema de reservas web en Flask con una base de datos SQL, y un modelo de churn en scikit-learn que predice la probabilidad de que los clientes de una tienda web abandonen. También desarrollé un chatbot local con un modelo de lenguaje a través de Ollama.
+
+Agradezco la oportunidad de considerar mi candidatura. Estoy ansioso por discutir cómo mis habilidades y experiencia pueden ser de utilidad para Solace Care.
+
+Atentamente,
+Sam Rivera","Recientemente completé un programa de formación en desarrollo de software y AI, donde adquirí habilidades en Python, SQL, Git y otras tecnologías.",needs a human
+09_solace_tech_ninja.txt,Jordan Lee,before,,energy; great attitude; love of technology,False,0,0,N/A,en,186,"Dear Hiring Manager,
+
+I am excited to apply for the Tech Ninja position at Solace Care, where I can utilize my technical skills and passion for problem-solving to contribute to the company's growth.
+
+With a strong background in data analysis, I am confident in my ability to help with systems, website, data, and other tasks as needed. My experience as a store manager has provided me with excellent organizational and leadership skills, which I believe will serve me well in this role.
+
+I am proficient in a range of tools, including Excel (advanced), SQL, Power BI, and Python (pandas and basics). I have also had the opportunity to work on personal projects, such as creating a sales dashboard in Power BI for my own store, which was used by the regional manager.
+
+I am eager to bring my energy and great attitude to a new challenge and am excited about the opportunity to work with technology. I am a quick learner and thrive in fast-paced environments.
+
+Thank you for considering my application. I look forward to the opportunity to discuss this position further.
+
+Sincerely,
+Jordan Lee","I am excited to apply for the Tech Ninja position at Solace Care, where I can utilize my technical skills and passion for problem-solving to contribute to the company's growth. | I am confident in my ability to help with systems, website, data, and other tasks as needed. | I have also had the opportunity to work on personal projects, such as creating a sales dashboard in Power BI for my own store, which was used by the regional manager. | I am eager to bring my energy and great attitude to a new challenge and am excited about the opportunity to work with technology. | I look forward to the opportunity to discuss this position further.",needs a human
+09_solace_tech_ninja.txt,Jordan Lee,after,,energy; great attitude; love of technology,False,0,0,N/A,en,165,"[Your Name]
+[Your Address]
+[City, Country]
+[Email Address]
+[Phone Number]
+
+[Date]
+
+Solace Care
+[Their Address]
+[City, Country]
+
+Dear Hiring Manager,
+
+I am excited to apply for the Tech Ninja position at Solace Care. As a detail-oriented and analytical individual with a passion for technology, I am confident that I can bring value to your team.
+
+With my background in sales and management, I have developed strong problem-solving skills and a keen eye for detail. My experience in analyzing sales data and creating dashboards using Power BI has given me a solid foundation in data analysis. I am eager to apply my skills in a new context and learn from your team.
+
+I am particularly drawn to this role because of the opportunity to work with a variety of systems and data. I am excited about the prospect of learning and growing with a dynamic team.
+
+Thank you for considering my application. I look forward to the opportunity to discuss my qualifications further.
+
+Sincerely,
+Jordan Lee",I am excited to apply for the Tech Ninja position at Solace Care. | I am particularly drawn to this role because of the opportunity to work with a variety of systems and data.,needs a human

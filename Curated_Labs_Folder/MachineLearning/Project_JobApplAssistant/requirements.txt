@@ -1,0 +1,5 @@
+# Python dependencies for the Job Application Assistant
+# Ollama itself and the llama3.2 model are installed separately.
+ollama>=0.4.3
+pydantic>=2,<3
+pandas>=2
